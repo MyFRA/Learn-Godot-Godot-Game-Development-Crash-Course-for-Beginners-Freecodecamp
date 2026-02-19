@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://mqod3j8pfwnt"]
+
+[ext_resource type="Script" uid="uid://byqhkkbm5l4rf" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=1516044131]
+position = Vector2(71, 28)
+script = ExtResource("1_ig7tw")
+
+[node name="Play Button" type="Button" parent="." unique_id=1072605347]
+offset_left = 7.0
+offset_top = 2.0
+offset_right = 48.0
+offset_bottom = 33.0
+text = "Play"
+
+[node name="Quit Button" type="Button" parent="." unique_id=1095623395]
+offset_left = 77.0
+offset_top = 80.0
+offset_right = 119.0
+offset_bottom = 111.0
+tooltip_text = "This is quit button"
+text = "Quit"
