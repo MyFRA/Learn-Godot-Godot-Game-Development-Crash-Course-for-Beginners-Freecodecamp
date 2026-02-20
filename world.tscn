@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c7pjve6fdlrwx"]
+
+[node name="World" type="Node2D" unique_id=29463583]
+
+[node name="Label" type="Label" parent="." unique_id=1240596874]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "This is the world"

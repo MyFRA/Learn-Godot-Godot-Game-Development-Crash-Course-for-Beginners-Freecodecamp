@@ -20,3 +20,6 @@ offset_right = 119.0
 offset_bottom = 111.0
 tooltip_text = "This is quit button"
 text = "Quit"
+
+[connection signal="pressed" from="Play Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="Quit Button" to="." method="_on_quit_button_pressed"]
